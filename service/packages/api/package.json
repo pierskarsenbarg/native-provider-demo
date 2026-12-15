@@ -12,6 +12,6 @@
     "@hono/swagger-ui": "^0.6.1",
     "@hono/zod-openapi": "^1.2.4",
     "@service/core": "workspace:*",
-    "hono": "^4.6.5"
+    "hono": "^5.0.2"
   }
 }
